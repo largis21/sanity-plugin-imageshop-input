@@ -1,6 +1,6 @@
 # sanity-plugin-imageshop-input
 
-> This is a **Sanity Studio v3** plugin.
+> This is a **Sanity Studio v6 and v7** plugin.
 
 ## Description
 This is a minimal plugin for integrating imageshop with Sanity. The plugin uses the Imageshop imagepicker iframe and is based on [This plugin](https://github.com/screentek/Sanity)
